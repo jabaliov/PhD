@@ -1,40 +1,42 @@
-# CS701 — Collected Past Questions (Original Wording)
+# CS701 — Past Questions by Topic
 
-> Questions collected from six uploaded source files. No answers are provided. Original phrasing, technical terms, and available answer choices are preserved as closely as possible. Source errors/typos are intentionally retained. Some scanned diagrams are not embedded; refer to the cited original source page.
+A collection based on past questions from different academic years. Questions are grouped by the closest relevant textbook section, without answers. Original terminology and answer options are preserved where readable. Some short notes are recollections rather than complete exam questions.
 
-> Classification is a best-fit study aid, not an official course mapping. **OUTSIDE** marks questions outside the specifically requested sections. Repeated questions from different sources are retained.
+> **Figures:** Image files are provided separately in the accompanying ZIP archive. Upload them to `CS701/images/` so the relative links below render on GitHub.
+
+## Reading references
+
+- **TCP:** [End-to-End TCP](https://book.systemsapproach.org/e2e/tcp.html) — sections 5.2.1, 5.2.4, 5.2.5, 5.2.6; [TCP Congestion Control](https://book.systemsapproach.org/congestion/tcpcc.html) — sections 6.3–6.3.3.
+- **SDN:** [SDN Architecture](https://sdn.systemsapproach.org/arch.html) — sections 3.1–3.5.
+- **5G:** [5G book](https://5g.systemsapproach.org/) — Overview, Radio Transmission, Radio Access Network, Mobile Core, Identity Management, Functional Components, User Plane.
+- **Cloud:** [5G / Cloud book index](https://5g.systemsapproach.org/) — Cloud Technology, Hardware Platform, Software Building Blocks, Switching Fabric, Edge Cloud, Hybrid Cloud. Confirm the edition's exact chapter URLs using its table of contents.
 
 # TCP
 
-## 5.2.1 End-to-End Issues (4 entries)
+## 5.2.1 End-to-End Issues
 
-### Q1 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q1
 
 Q[1] What setting do Source and Destination end devices agree on during a
 TCP connection establishment phase?
 
-### Q2 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q2
 
 Q[2] In TCP connection management is connection establishment the
  only function it manages?
 
-### Q5 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q5
 
 [5] Explain how can a TCP connection be fully utilized (keeping the pipe
 full)?
 
-### Prompt 9 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 9
 
 -TCP header: what parts do end devices agree on?
 
-## 5.2.4 Sliding Window Revisited (1 entries)
+## 5.2.4 Sliding Window Revisited
 
-### Q3 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q3
 
 Q[3] Consider a wide area network in which two hosts, X1 and Y2, are
  connected through an 80 km communication link with a data speed of 1
@@ -54,62 +56,53 @@ Q[3] Consider a wide area network in which two hosts, X1 and Y2, are
     2-2] In this scenario will the receive buffer in host Y2 get full? How many times?
  Will this add more delay to the file transmission?
 
-## 5.2.5 Triggering Transmission (3 entries)
+## 5.2.5 Triggering Transmission
 
-### QUESTION 9 — MCQ S-2024(1).pdf
-*Source: MCQ S-2024(1).pdf, page 1–3*
+### QUESTION 9
 
-QUESTION 9
-    1. The TCP protocol running on a host was configured to immediately send
+The TCP protocol running on a host was configured to immediately send
       any bytes received from an application to its destination. TCP will send
       the bytes to the destination even if they did not complete one MSS. This
         will cause the problem known as ______________________ to occur.
-               I. Destination overwhelming.
-              II. Nagle’s problem.
-              III. Silly Window Syndrome.
-           IV. Congestion.
+- I. Destination overwhelming.
+- II. Nagle’s problem.
+- III. Silly Window Syndrome.
+- IV. Congestion.
 
-### Q6 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q6
 
 [6] What is the relationship between Silly Window Syndrome and Nagle’s
 Algorithm?
 
-### Q7 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q7
 
 [7] Can a TCP-sender inform the TCP-receiver how to break the stream of
 bytes into records? Explain your answer.
 
-## 5.2.6 Adaptive Retransmission (4 entries)
+## 5.2.6 Adaptive Retransmission
 
-### QUESTION 7 — MCQ S-2024(1).pdf
-*Source: MCQ S-2024(1).pdf, page 1–3*
+### QUESTION 7
 
-QUESTION 7
-    1. TCP uses an adaptive retransmission mechanism to calculate
+TCP uses an adaptive retransmission mechanism to calculate
       the timeout value for a TCP connection’s timer. This mechanism takes
        into consideration an important factor which is______________________.
-               I. Host congestion.
-              II. variance in recorded round trip times.
-              III. Estimated round trip time.
-           IV. Destination buffer size.
+- I. Host congestion.
+- II. variance in recorded round trip times.
+- III. Estimated round trip time.
+- IV. Destination buffer size.
 
-### QUESTION 10 — MCQ S-2024(1).pdf
-*Source: MCQ S-2024(1).pdf, page 1–3*
+### QUESTION 10
 
-QUESTION 10
-     1.  In calculating TCP timeout timers for adaptive retransmissions
+In calculating TCP timeout timers for adaptive retransmissions
       the sampleRTT measure is used. However, retransmission RTTs are not
       sampled because_____________________.
-               I. Arriving acknowledgements are sampled randomly.
-              II. Retransmitted segments do not get acknowledgements.
-              III. Sampling all transmissions is an overhead.
-           IV. Arriving acknowledgements are difficult to pair with the correct sent
+- I. Arriving acknowledgements are sampled randomly.
+- II. Retransmitted segments do not get acknowledgements.
+- III. Sampling all transmissions is an overhead.
+- IV. Arriving acknowledgements are difficult to pair with the correct sent
         segment (original / copy) (i.e. you don’t know which segment it ACKs).
 
-### Q2 — Midterm 2 (2024)
-*Source: Midterm 2 (2024), page see source*
+### Q2
 
 Q[2] During an active TCP connection TCP is periodically calculating the timeout
 timer value using Jacobson/Karels algorithm. The round-trip times for each
@@ -136,14 +129,7 @@ book.]
  (d) what is the advantage of using adaptive algorithms to calculate timeout
 values?[1]
 
-                                     1
-                         Faculty of Computing and Information Technology
-                              Department of Computer Science
-
-                                         Fall 2024
-
-### Q4 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q4
 
 Q[4] TCP is monitoring an active connection and collecting the necessary
  data to calculate the timeout timer adaptively (i.e. it uses the adaptive
@@ -165,22 +151,15 @@ Q[4] TCP is monitoring an active connection and collecting the necessary
     (a)    Calculate the timeout value using the latest adaptive retransmission
     mechanism.
 
-                                        1
-                           Faculty of Computing and Information Technology
-                               Department of Computer Science
-
-                  CS 701 Advanced Topics in Networking
-
-                                              Fall 2024
-
   (b)    Is there a need to double the calculated timeout, explain your answer?
 
-## 6.3 TCP Congestion Control (4 entries)
+## 6.3 TCP Congestion Control
 
-### Q11 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q11
 
 Q[11] Study the TCP trace in the figure below answer the following:
+
+![TCP congestion-control trace](images/tcp-q11-congestion-trace.png)
 
         11-1] Extract the time intervals representing slow start on startup, slow
         start after timeout.
@@ -191,40 +170,27 @@ Q[11] Study the TCP trace in the figure below answer the following:
 
        11-4]Does this trace show fast retransmission and fast recovery?
 
-                                               4
-                            Faculty of Computing and Information Technology
-                                Department of Computer Science
-
-                   CS 701 Advanced Topics in Networking
-
-                                               Fall 2024
-
-### Prompt 11 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 11
 
 -Adaptive congestion control figure: trace algorithms and their actions.
 
-### Prompt 14 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 14
 
 -Adaptive congestion control algorithm formula and final results.
 
-### Prompt 15 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 15
 
 -Sign of congestion.
 
-## 6.3.1 Additive Increase/Multiplicative Decrease (1 entries)
+## 6.3.1 Additive Increase/Multiplicative Decrease
 
-### Prompt 17 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 17
 
 -AIMD , decreased CW to the half.
 
-## 6.3.2 Slow Start (2 entries)
+## 6.3.2 Slow Start
 
-### Q3 — Midterm 2 (2024)
-*Source: Midterm 2 (2024), page see source*
+### Q3
 
 Q[3] Assume that a TCP protocol connection is successfully established. The
 source of this connection will send a large file to the receiver. This TCP
@@ -247,37 +213,16 @@ following questions.                                          [4 Marks]
 
      ACK rule, how will this affect the functionality of congestion control.
 
-                                     2
-                         Faculty of Computing and Information Technology
-                              Department of Computer Science
-
-                                         Fall 2024
-
-### Q8 — Midterm (2024)
-*Source: Midterm (2024), page see source*
+### Q8
 
 Q[8] Study the TCP protocol flow diagram shown in figure 1 below that
  represents the segment exchange between source “A” and destination
  “B”. Then complete the missing information in the scenario description
  sentences
 
-                                      2
-                         Faculty of Computing and Information Technology
-                              Department of Computer Science
-
-                 CS 701 Advanced Topics in Networking
-
-                                            Fall 2024
-
 Figure 1: An Active TCP Connection
 
-                                     3
-                                      Faculty of Computing and Information Technology
-                                         Department of Computer Science
-
-                         CS 701 Advanced Topics in Networking
-
-                                                         Fall 2024
+![Figure 1: An Active TCP Connection](images/tcp-q8-active-connection.png)
 
               8-1] Was the connection established successfully? Explain which
            segments are involved in the connection establishment phase.
@@ -290,75 +235,65 @@ then put buffer size=1
              8-4] Explain the Congestion control algorithm activated in the shown
             connection.
 
-## 6.3.3 Fast Retransmit and Fast Recovery (0 entries)
+## 6.3.3 Fast Retransmit and Fast Recovery
 
 # SDN
 
-## 3.1 Software Stack (6 entries)
+## 3.1 Software Stack
 
-### Q1 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q1
 
 [1] Discuss one problem that SDN solved for network operators.  The computing industry was historically structured as a vertical market. This meant that a
 
-### Q2 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q2
 
 [2] In the slides SDN was defined as “A network in which the control plane is physically separate from the forwarding plane, and a single control plane controls several forwarding devices.”, What does this definition imply? Explain your answer.
 
-### Q3 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q3
 
 [3] What benefits did SDN gain from the transformation of the vertical mainframe?
 
-### Q2 — واجب دفعتنا(1).pdf
-*Source: واجب دفعتنا(1).pdf, page 2–5*
+### Q2
 
 [Q2] Give one problem that SDN solved for network operators.
 
-### Prompt 7 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 7
 
 -How 5G integrated with SDN , advantages, who benefited most.
 
-### Prompt 10 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 10
 
 -SDN software stack figure: What is the component that responsible for control plane ? explain one of the roles of this component.
 
-## 3.2 Bare-Metal Switch (0 entries)
+## 3.2 Bare-Metal Switch
 
-## 3.3 Switch OS (0 entries)
+## 3.3 Switch OS
 
-## 3.4 Network OS (0 entries)
+## 3.4 Network OS
 
-## 3.5 Leaf-Spine Fabric (1 entries)
+## 3.5 Leaf-Spine Fabric
 
-### Q4 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q4
 
 [4] Explain what is the relation between SD-Fabric and leaf-spine fabric? Next briefly describe what is the role played by SD-Fabric in the SDN architecture?
 
 # 5G
 
-## 2.1 Overview (0 entries)
+## 2.1 Overview
 
-## 2.2 Radio Transmission (0 entries)
+## 2.2 Radio Transmission
 
-## 2.3 Radio Access Network (3 entries)
+## 2.3 Radio Access Network
 
-### Q5 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q5
 
 [5] In 5G cellular networks, the base station forwards both control and user plane packets between the Mobile Core and the UE. Does this include handover messages? Explain your answer.
 
-### Q6 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q6
 
 [6] In the 5G mobile cellular networks architecture what is the backhaul network? What role does it play and is it part of the 3GPP standards?
 
-### Q1 — واجب دفعتنا(1).pdf
-*Source: واجب دفعتنا(1).pdf, page 2–5*
+### Q1
 
 [Q1] In 5G cellular networks, the base station forwards both control and user
 
@@ -366,141 +301,127 @@ plane packets between the Mobile Core and the UE. Does this include handover
 
 messages? Explain your answer.
 
-## 2.4 Mobile Core (1 entries)
+## 2.4 Mobile Core
 
-### Prompt 16 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 16
 
 -5GC , and functions of control plan.
 
-## 5.1 Identity Management (2 entries)
+## 5.1 Identity Management
 
-### Q7 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q7
 
 [7] Referring to the 5G per-UE connection sequence discussed in the book, explain why does the secure control channel between the UE and the Core-CP 2 remains available? (See Figure 13 in the Web version of the book)
 
-### Prompt 1 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 1
 
 Referring to the 5G per-UE connection sequence discussed in the book, explain why does the secure control channel between the UE and the Core-CP 2 remains available? (See Figure 13 in the Web version of the book)
 
-## 5.2 Functional Components (0 entries)
+## 5.2 Functional Components
 
-## 5.4 User Plane (0 entries)
+## 5.4 User Plane
 
 # Edge Cloud
 
-## 1.3 Cloud Technology (2 entries)
+## 1.3 Cloud Technology
 
-### Prompt 8 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 8
 
 -cloud platform: why we study it , two responsibilities of the components .
 
-### Prompt 18 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 18
 
 Key point in cloud is virtualization
 
-## 1.3.1 Hardware Platform (1 entries)
+## 1.3.1 Hardware Platform
 
-### Q3 — واجب دفعتنا(1).pdf
-*Source: واجب دفعتنا(1).pdf, page 2–5*
+### Q3
+
+> This question refers to two diagrams in lecture slides 11 and 58. Those original slide figures were not supplied and are therefore not reproduced.
 
 [Q3] How does the cloud components shown in the figure titled “An Overview of
 a Cloud Computing System” in slide 11 map to the cloud components shown in
 figure titled “ Cloud Technology - Hardware Platform” in slide 58 (see slides of
 topic 7)?
 
-## 1.3.2 Software Building Blocks (1 entries)
+## 1.3.2 Software Building Blocks
 
-### Q9 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q9
 
 [9] Discuss what is the effect of disaggregation on cloud computing?
 
-## 1.3.3 Switching Fabric (1 entries)
+## 1.3.3 Switching Fabric
 
-### Q8 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q8
 
 [8] Figure 1 shows the Server-routed networking scheme used in a data center network (DCN). Given the following path which two servers are communicating and where are they located? Next explain, how are the messages routed between the two servers.
 
-## 2.1 Edge Cloud (2 entries)
+## 2.1 Edge Cloud
 
-### Q11 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q11
 
 [11] Compare between Cloud computing and Edge computing in terms of their architecture?
 
-### Q4 — واجب دفعتنا(1).pdf
-*Source: واجب دفعتنا(1).pdf, page 2–5*
+### Q4
 
 [Q4] Compare between Cloud computing and Edge computing in terms of their
 architecture?
 
-## 2.2 Hybrid Cloud (2 entries)
+## 2.2 Hybrid Cloud
 
-### Q10 — مراجعة 2024(1).pdf
-*Source: مراجعة 2024(1).pdf, page 1–4*
+### Q10
 
 [10] Is a hybrid Cloud another instance of a hyperscale datacenter? Also, explain what is the role of an AMP in the hybrid cloud?
 
-### Prompt 6 — الاختبار النهائي  بدون حل 2025(1).docx
-*Source: الاختبار النهائي  بدون حل 2025(1).docx, page 1*
+### Prompt 6
 
 -Comparison between hybrid and hyper scale cloud.
 
 # ⚠️ OUTSIDE — Questions beyond the specified sections
 
-### QUESTION 1 — MCQ S-2024(1).pdf
-**OUTSIDE specified topics** · Source: MCQ S-2024(1).pdf, page 1–3 · Suggested topic: other networking chapters
+### QUESTION 1
+**⚠️ OUTSIDE the specified sections**
 
-QUESTION 1
-    1. A Student is watching a prerecorded lecture using his browser from a
+A Student is watching a prerecorded lecture using his browser from a
       streaming website (e.g. Youtube). After watching the lecture for half an
       hour the browser must play the video frames stored in bytes 900K and
       up. However, his browser downloaded 890k bytes from the server. This
      means the students lecture_______________.
-               I. Will continue to play until the student pauses the lecture.
-              II. Will continue to play normally.
-              III. Will be interrupted and the video will start from the beginning.
-           IV. Will be interrupted and the video will freeze.
+- I. Will continue to play until the student pauses the lecture.
+- II. Will continue to play normally.
+- III. Will be interrupted and the video will start from the beginning.
+- IV. Will be interrupted and the video will freeze.
 
-### QUESTION 2 — MCQ S-2024(1).pdf
-**OUTSIDE specified topics** · Source: MCQ S-2024(1).pdf, page 1–3 · Suggested topic: other networking chapters
+### QUESTION 2
+**⚠️ OUTSIDE the specified sections**
 
-QUESTION 2
-    1. The Internet is a packet switched network that applies the service
+The Internet is a packet switched network that applies the service
      model known as________________
-               I.           Constant Bit Rate model.
-              II.         Minimum 100 ms delay model.
-              III.           Best Effort model.
-           IV.           Real time model.
+- I. Constant Bit Rate model.
+- II. Minimum 100 ms delay model.
+- III. Best Effort model.
+- IV. Real time model.
 
-### QUESTION 3 — MCQ S-2024(1).pdf
-**OUTSIDE specified topics** · Source: MCQ S-2024(1).pdf, page 1–3 · Suggested topic: other networking chapters
+### QUESTION 3
+**⚠️ OUTSIDE the specified sections**
 
-QUESTION 3
-    1. Movies-R-US is a video streaming service that deploys a CDN network. A
+Movies-R-US is a video streaming service that deploys a CDN network. A
      new movie is being offered to the clients of Movies-R-US which, many
        clients are waiting for its arrival. Thus, a large number of requests is
       expected to arrive at the service servers. This means Movies-R-US
        servers will______________________.
-               I.  be overloaded by too many concurrent requests. However, they
+- I. be overloaded by too many concurrent requests. However, they
          maintain good response time.
-              II. redirect requests to different CDN companies.
-              III. be overloaded by too many concurrent requests. Since a server has a
+- II. redirect requests to different CDN companies.
+- III. be overloaded by too many concurrent requests. Since a server has a
            finite number of resources (CPU, memory, disk bandwidth, etc.).
-           IV. redirect requests to different server surrogates. Thus, maintaining
+- IV. redirect requests to different server surrogates. Thus, maintaining
         good response time and throughput.
 
-### QUESTION 4 — MCQ S-2024(1).pdf
-**OUTSIDE specified topics** · Source: MCQ S-2024(1).pdf, page 1–3 · Suggested topic: other networking chapters
+### QUESTION 4
+**⚠️ OUTSIDE the specified sections**
 
-QUESTION 4
-    1. Three Applications each running on a different host, Host (A), Host (B)
+Three Applications each running on a different host, Host (A), Host (B)
      and Host (C).These applications are exchanging messages, and they
       chose transport layer UDP to communicate. The relevant addresses of
       the hosts are as follows:
@@ -511,35 +432,33 @@ QUESTION 4
       running on Host(C) and also the running application on Host (B) sends a
      message to the same application on Host (C). Messages will be delivered
        to queues at________________________-
-               I.  Specific port on Host (C) identified by 4-part address (Source IP and
+- I. Specific port on Host (C) identified by 4-part address (Source IP and
          port# & Destination IP and port#).
-              II. Specific port on Host (C) identified by 2-part address (Source port# &
+- II. Specific port on Host (C) identified by 2-part address (Source port# &
          Destination port#).
-              III. Port# = 4056 on Host (C).
-           IV. Application on Host (C) can communicate only with one application at
+- III. Port# = 4056 on Host (C).
+- IV. Application on Host (C) can communicate only with one application at
          a time.
 
-### QUESTION 5 — MCQ S-2024(1).pdf
-**OUTSIDE specified topics** · Source: MCQ S-2024(1).pdf, page 1–3 · Suggested topic: other networking chapters
+### QUESTION 5
+**⚠️ OUTSIDE the specified sections**
 
-QUESTION 5
-    1. The main difference between queuing disciplines FIFO and Fair Queuing
+The main difference between queuing disciplines FIFO and Fair Queuing
         is ______________.
-               I. FIFO uses different queues for every packet flow passing through its
+- I. FIFO uses different queues for every packet flow passing through its
           router. While Fair queuing uses one queue for all flows.
-              II. FIFO uses one queue for all packet flows passing through its router.
+- II. FIFO uses one queue for all packet flows passing through its router.
          While Fair queuing uses a different queue for each flow.
-              III. FIFO uses a tail drop queue for all packet flows passing through its
+- III. FIFO uses a tail drop queue for all packet flows passing through its
           router. While Fair queuing uses one queue without tail drop.
-           IV. FIFO uses only one priority queue for all packet flows passing through
+- IV. FIFO uses only one priority queue for all packet flows passing through
             its router. While Fair queuing uses one weighted queue for packet
           flows.
 
-### QUESTION 6 — MCQ S-2024(1).pdf
-**OUTSIDE specified topics** · Source: MCQ S-2024(1).pdf, page 1–3 · Suggested topic: other networking chapters
+### QUESTION 6
+**⚠️ OUTSIDE the specified sections**
 
-QUESTION 6
-    1. Consider a router that is managing three flows, on which packets of
+Consider a router that is managing three flows, on which packets of
       constant size arrive at the following wall clock times:
        FlowA:1,2,4,6,7,9,10
        FlowB:2,6,8,11,12,15
@@ -553,24 +472,23 @@ QUESTION 6
        wall clock time when it is transmitted by the router. Arrival
       time ties (arrive at the same time) are to be resolved in the order of A, B,
       C. At wall clock time = 2 the next packet sent will be:
-               I.         From Flow A @ clock time 1.
-              II.         From Flow B @ clock time 2.
-              III.         From Flow A @ clock time 2.
-           IV.         From Flow C @ clock time 1.
+- I. From Flow A @ clock time 1.
+- II. From Flow B @ clock time 2.
+- III. From Flow A @ clock time 2.
+- IV. From Flow C @ clock time 1.
 
-### QUESTION 8 — MCQ S-2024(1).pdf
-**OUTSIDE specified topics** · Source: MCQ S-2024(1).pdf, page 1–3 · Suggested topic: other networking chapters
+### QUESTION 8
+**⚠️ OUTSIDE the specified sections**
 
-QUESTION 8
-    1. A video conference application is considered a real time application
+A video conference application is considered a real time application
       because _____________________.
-               I.  it has high congestion control requirements.
-              II. it has high timing requirements on data delivery.
-              III. it has high security requirements.
-           IV. it has high reliability requirements on data delivery.
+- I. it has high congestion control requirements.
+- II. it has high timing requirements on data delivery.
+- III. it has high security requirements.
+- IV. it has high reliability requirements on data delivery.
 
-### Q4 — Midterm 2 (2024)
-**OUTSIDE specified topics** · Source: Midterm 2 (2024), page see source · Suggested topic: other networking chapters
+### Q4
+**⚠️ OUTSIDE the specified sections**
 
 Q[4] A clothing company that has different branches in different cities has
 implemented virtual private networks VPNs to allow their applications to make
@@ -580,15 +498,13 @@ will the application messages be forwarded between end devices. [3 Marks]
 [Note: You explanation should be one paragraph including important facts related to the
 mechanism]
 
-                                     3
-
-### Q9 — Midterm (2024)
-**OUTSIDE specified topics** · Source: Midterm (2024), page see source · Suggested topic: other networking chapters
+### Q9
+**⚠️ OUTSIDE the specified sections**
 
 Q[9] Compare between Queuing Disciplines FIFO and Fair Queuing?
 
-### Q10 — Midterm (2024)
-**OUTSIDE specified topics** · Source: Midterm (2024), page see source · Suggested topic: other networking chapters
+### Q10
+**⚠️ OUTSIDE the specified sections**
 
 Q[10] Two users, one using Telnet and one sending files with FTP, both
        send their traffic out via router R. The outbound link from R is slow
@@ -601,8 +517,8 @@ Q[10] Two users, one using Telnet and one sending files with FTP, both
          (a) Round-robin service.
         (b) Fair queuing.
 
-### Q12 — Midterm (2024)
-**OUTSIDE specified topics** · Source: Midterm (2024), page see source · Suggested topic: other networking chapters
+### Q12
+**⚠️ OUTSIDE the specified sections**
 
 Q[12] Compare between the two protocols RTP and UDP. Use the following
 criteria. The criteria list: Type of application served, Does it perform the
@@ -610,14 +526,3 @@ demultiplexing service, finally explain if it uses sequence numbers and
 why.
 
 [Note: Do not include the RTCP protocol in the comparison]
-
-                                       5
-
-# Source files
-
-- واجب دفعتنا(1).pdf
-- مراجعة 2024(1).pdf
-- MCQ S-2024(1).pdf
-- اسئلة الميد 2(1).pdf
-- أسئلة الميد(1).pdf
-- الاختبار النهائي  بدون حل 2025(1).docx
