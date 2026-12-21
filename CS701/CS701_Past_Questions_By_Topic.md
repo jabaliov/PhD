@@ -1,8 +1,10 @@
 # CS701 — Past Questions by Topic
 
-A collection based on past questions from different academic years. Questions are grouped by the closest relevant textbook section, without answers. Original terminology and answer options are preserved where readable. Some short notes are recollections rather than complete exam questions.
+A collection based on past questions and practice assignments from different academic years. Questions are grouped by the closest relevant textbook section, without answers. Original terminology and answer options are preserved where readable. Some short notes are recollections rather than complete exam questions.
 
-> **Figures:** Image files are provided separately in the accompanying ZIP archive. Upload them to `CS701/images/` so the relative links below render on GitHub.
+> **Figures:** Upload all PNG files from the ZIP `images/` folder to `CS701/images/`. The Markdown uses relative image paths.
+
+> **Update:** Homework 2 contributed 29 additional questions (5G Q1–17 and Cloud Q18–29). TCP Q30–31 were already included and are not duplicated.
 
 ## Reading references
 
@@ -281,9 +283,61 @@ then put buffer size=1
 
 ## 2.1 Overview
 
+### Homework 2 — Q1
+
+What is the role of the 3rd Generation Partnership Project (3GPP) in mobile cellular networks?
+        Explain the significance of 3GPP Release 15 in the evolution of 5G.
+
+### Homework 2 — Q2
+
+In the 5G mobile cellular network architecture, what is the backhaul network, and what role does it
+        play? Does 3GPP prescribe how the backhaul network must be implemented? Justify your answer.
+
+### Homework 2 — Q3
+
+-Essay 150 Words- The 3GPP and O-RAN Alliance both contribute to the development of mobile
+         cellular networks. Explain their respective roles and discuss why opening the Radio Access Network
+       (RAN) is important for reducing vendor lock-in and encouraging innovation.
+
+### Homework 2 — Q4
+
+-Essay 150 Words- Refer to Figure 1 in Chapter 1, which illustrates the architecture of a global mobile
+       network. Explain how mobile traffic is aggregated from base stations and connected to the
+       backbone network. Discuss how this architecture supports both large nationwide Mobile Network
+       Operators (MNOs) and smaller regional operators.
+
+### Homework 2 — Q5
+
+What is User Equipment (UE) in a 5G cellular network? Give three examples of UE devices and
+        explain how a UE interacts with the Radio Access Network (RAN) and the Mobile Core to obtain
+       network connectivity.
+
+### Homework 2 — Q6
+
+Does the term "Private 5G" mean that 5G technology is intended exclusively for private
+        organizations and cannot be used by public mobile network operators, such as Saudi Telecom
+      Company (STC)? Explain your answer.
+
+### Homework 2 — Q11
+
+Referring to Figure 1, explain how the Radio Access Network (RAN), backhaul network, and Mobile
+       Core work together to provide connectivity for Internet of Things (IoT) devices. Identify and explain
+      two of the target capabilities of 5G for supporting Massive IoT applications, as described in the
+        introduction to Chapter 1.
+
+![Figure — 5G cellular network](images/5g-mobile-cellular-network.png)
+
+
 ## 2.2 Radio Transmission
 
 ## 2.3 Radio Access Network
+
+### Homework 2 — Q7
+
+In 5G cellular networks, the base station forwards both control-plane and user-plane packets
+      between the Mobile Core and the UE. Are handover-related control messages handled in the same
+      manner? Explain your answer.
+
 
 ### Q5
 
@@ -303,11 +357,50 @@ messages? Explain your answer.
 
 ## 2.4 Mobile Core
 
+### Homework 2 — Q8
+
+Referring to the per-UE connection sequence illustrated in Figure 13 in Chapter 2, explain why it is
+       necessary to maintain the secure control channel between the UE and the Core-CP after user-plane
+        connectivity has been established.
+
+### Homework 2 — Q9
+
+-Essay 150 Words- Referring to Figure 13 in Chapter 2 and the Mobile Core functional components
+       described in Section 5.2, explain the roles of the relevant 5G Core functions in establishing:
+         (1)   The secure control-plane channel between the UE and the Mobile Core.
+         (2)   The user-plane connectivity between the UE and the external network.
+
+### Homework 2 — Q10
+
+-Essay 150 Words- A user activates a new mobile device and connects it to a 5G cellular network.
+        Identify and explain three essential services provided by the Mobile Core to support the device's
+        connectivity. For each service, state its purpose and explain why it is necessary.
+
+### Homework 2 — Q14
+
+-Essay 150 Words- The 5G Mobile Core adopts a Service-Based Architecture (SBA) consisting of
+        multiple functional components. Explain how separating the Mobile Core into distinct control-plane
+      and user-plane functions supports scalability and flexibility. In your answer, discuss the roles of the
+      AMF, SMF, and UPF.
+
+
 ### Prompt 16
 
 -5GC , and functions of control plan.
 
 ## 5.1 Identity Management
+
+### Homework 2 — Q12
+
+Explain the difference between the International Mobile Subscriber Identity (IMSI) and an IP
+       address in a mobile cellular network. What is the purpose of each identifier?
+
+### Homework 2 — Q13
+
+Why does a mobile cellular network need to maintain both static subscriber information and
+       dynamic device-location information? Explain how these two types of information support mobile
+        connectivity.
+
 
 ### Q7
 
@@ -319,11 +412,69 @@ Referring to the 5G per-UE connection sequence discussed in the book, explain wh
 
 ## 5.2 Functional Components
 
+### Homework 2 — Q15
+
+What is SD-Core, and how does its use of Kubernetes-hosted containers support the
+       implementation of the 5G Mobile Core?
+
+### Homework 2 — Q16
+
+Why does SD-Core require an SCTP load balancer in front of multiple AMF instances? Explain the
+        role of the shared backend data store in supporting these instances.
+
+
 ## 5.4 User Plane
+
+### Homework 2 — Q17
+
+-Essay 150 Words- The textbook describes two approaches to implementing the 5G User Plane
+        Function: a software-based microservice implementation and a P4-based programmable switch
+       implementation. Compare these approaches in terms of packet forwarding, scalability, and state
+      management. Explain why maintaining per-UE state presents a challenge for horizontally scaling a
+       software-based UPF.
+
 
 # Edge Cloud
 
 ## 1.3 Cloud Technology
+
+### Homework 2 — Q19
+
+Distinguish between a hyperscaler (core) cloud and an edge cloud. What are the benefits of
+        building edge clouds?
+
+### Homework 2 — Q20
+
+Is 5G-Connectivity-as-a-Service an essential component of every cloud or edge cloud architecture?
+         Justify your answer and explain why it is included in the Aether edge cloud architecture.
+
+### Homework 2 — Q22
+
+Compare the concepts of virtualization discussed in the lecture slides and disaggregation explained
+         in Section 1.2 of the book. Explain how both concepts contribute to the design and operation of
+      modern cloud computing systems.
+
+### Homework 2 — Q24
+
+Explain the main differences between the three cloud computing service models (IaaS, PaaS and
+        SaaS). Based on these differences, explain why Aether is classified as a Platform-as-a-Service (PaaS).
+
+### Homework 2 — Q25
+
+Compare the roles of a hypervisor and a container runtime such as Docker in supporting cloud
+       workloads. Is Kubernetes an alternative to a hypervisor? Justify your answer.
+
+### Homework 2 — Q27
+
+Explain why network virtualization is important in cloud computing. Describe the roles of virtual
+         links, virtual NICs (VNICs) and virtual switches (vSwitches) in supporting virtual networks over a
+       shared physical infrastructure.
+
+### Homework 2 — Q28
+
+Why does disaggregation increase the need for orchestration and lifecycle management in modern
+       cloud computing systems?
+
 
 ### Prompt 8
 
@@ -334,6 +485,21 @@ Referring to the 5G per-UE connection sequence discussed in the book, explain wh
 Key point in cloud is virtualization
 
 ## 1.3.1 Hardware Platform
+
+### Homework 2 — Q18
+
+Refer to Figure 2 below showing an example cloud, and answer the following:
+         (a)   Explain why a cloud computing platform needs server racks. What is the average number of
+             blades per rack, and is this number fixed across all cloud implementations? Justify your
+             answer.
+        (b)   Explain the role of switches in the cloud platform shown in the Figure. How are these
+             switches interconnected, and what are the advantages of this switching topology?
+         (c)    Explain the roles of Kubernetes and Helm in the cloud platform shown in Figure 2. Could a
+             cloud computing platform be implemented without using either of these software
+             technologies? Justify your answer.
+
+![Figure — Leaf-spine cloud platform](images/cloud-leaf-spine-platform.png)
+
 
 ### Q3
 
@@ -352,11 +518,25 @@ topic 7)?
 
 ## 1.3.3 Switching Fabric
 
+### Homework 2 — Q26
+
+Distinguish between the Round Robin and Least-Connect load balancing algorithms used in data
+       center networks. Under what conditions would the Least-Connect algorithm be more suitable than
+       the Round Robin algorithm? Justify your answer.
+
+
 ### Q8
 
 [8] Figure 1 shows the Server-routed networking scheme used in a data center network (DCN). Given the following path which two servers are communicating and where are they located? Next explain, how are the messages routed between the two servers.
 
 ## 2.1 Edge Cloud
+
+### Homework 2 — Q29
+
+Explain how the distribution of the 5G Mobile Core control plane and user plane between the
+        central cloud and the edge cloud in Aether supports local breakout. Why is local breakout beneficial
+        for latency-sensitive enterprise applications?
+
 
 ### Q11
 
@@ -368,6 +548,22 @@ topic 7)?
 architecture?
 
 ## 2.2 Hybrid Cloud
+
+### Homework 2 — Q21
+
+Explain how and why a hyperscaler (core) cloud can be extended to support a hybrid cloud
+        architecture.
+
+### Homework 2 — Q23
+
+Compare the conventional centralized cloud architecture shown in Figure 3 with the Aether hybrid
+       cloud architecture shown in Figure 4. Identify the main comparison criteria and use them to
+      compare the two architectures.
+
+![Figure — Traditional cloud](images/traditional-cloud.png)
+
+![Aether hybrid cloud](images/aether-hybrid-cloud.png)
+
 
 ### Q10
 
